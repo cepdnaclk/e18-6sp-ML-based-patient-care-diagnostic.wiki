@@ -9,4 +9,3 @@ The users enters a considerable amount of sensitive information. Therefore, when
 The following image describes, how and what type of data flows through our system.
 
 ![image](https://github.com/cepdnaclk/e18-6sp-ML-based-patient-care-diagnostic/assets/73426961/a9dc1ac0-6a32-46a6-b07a-92300ab7cd2f)
-
