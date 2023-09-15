@@ -1,6 +1,6 @@
 # Data flow
 
-The overview of the data flow in our system would be that the user enters data on symptoms via the frontend (mobile application), the application then makes an API call to the hosted machine learnings models to make predictions for the user. The predictions are displayed on the mobile application. 
+The overview of the data flow in our system would be that the user enters data on symptoms via the frontend (mobile application), the application then makes an API call to the hosted machine learning models to make predictions for the user. The predictions are displayed on the mobile application. 
 
 User information such as name, weight, height and such not so frequently changing data will be sent to the database in the backend for storing. This information will be used by the machine learning models to make more accurate predictions on a user's medical state.  
 
