@@ -4,7 +4,7 @@ The overview of the data flow in our system would be that the user enters data o
 
 User information such as name, weight, height and such not so frequently changed data will be sent to the database in the backend for storing. This information will be used by the machine learning models to make more accurate predictions on a user's medical state.  
 
-The users enters a considerable amount of sensitive information. Therefore, when storing and transmitting this data between nodes we paid attention to security and integrity to ensure both privacy and correct results being displayed. If at any node the data is distorted, the advice the app gives a use would change and since this is medic related, it could cost lives. 
+The users enter a considerable amount of sensitive information. Therefore, when storing and transmitting this data between nodes we paid attention to security and integrity to ensure both privacy and correct results being displayed. If at any node the data is distorted, the advice the app gives a use would change and since this is medic related, it could cost lives. 
 
 The following image describes, how and what type of data flows through our system.
 
