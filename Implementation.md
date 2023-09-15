@@ -1,8 +1,8 @@
 ## Technologies
 
-We identify the proposed solution in a two-node design architecture. We the backend and the server where the ML models are, and then the frontend application.
+We identify the proposed solution in a two-node design architecture. The backend and the server where the ML models are, and then the frontend application.
 
-Understanding the need for data storing security, security of data transmission and accurate measurement taking by the hardware, we decided on using the following tools and technologies to make our solution work at its best.
+Understanding the need for data storing security, security of data transmission, we decided on using the following tools and technologies to make our solution work at its best.
 
 Our team focuses on dependability, accuracy, security and availability of our product. We thus hope to continue doing research and make changes to the technologies used when ever needed.
 
