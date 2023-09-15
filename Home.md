@@ -16,7 +16,7 @@ The motivation behind our project is to bridge this gap of knowledge between a d
 
 We use machine learning and data inferring techniques to make predictions on the type of disease, type of pre- care and the risk a patient is in and how immediately he/ she needs medical attention.
 
-Our product is an android application that allows a user to communicate with us about how he/ she is feeling and what symptoms they are show when ill. The application uses this information and makes predictions using the remotely hosted Machine Learning Models.   
+Our product is an android application that allows a user to communicate with us about how he/ she is feeling and what symptoms they show when ill. The application uses this information and makes predictions using the remotely hosted Machine Learning Models.   
 
 
 
